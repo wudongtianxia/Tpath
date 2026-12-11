@@ -1,0 +1,21 @@
+# 编译产物
+*.o
+*.obj
+*.exe
+*.out
+tpath
+build/
+out/
+
+# IDE / 编辑器
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+compile_commands.json
+
+# 系统
+Thumbs.db
+.DS_Store
+desktop.ini
